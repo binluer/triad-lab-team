@@ -1,6 +1,0 @@
-# 私密配置：不要提交任何真实 API Key
-*.key
-*.pem
-.env
-secrets.*
-config.local.json
